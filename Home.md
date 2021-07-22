@@ -2,6 +2,7 @@
 Welcome to the Artifality Wiki! Here you can see the full list of Artifality's features.
 
 ## Items
+* Crystal Shards
 * [Ukulele](https://github.com/PinkGoosik/artifality/wiki/Ukulele)
 * [Zeus Staff](https://github.com/PinkGoosik/artifality/wiki/Zeus-Staff)
 * [Invisibility Cape](https://github.com/PinkGoosik/artifality/wiki/Invisibility-Cape)
@@ -17,7 +18,7 @@ Welcome to the Artifality Wiki! Here you can see the full list of Artifality's f
 
 ## Enchantments
 
-* Lunar Damage
+* [Lunar Damage](https://github.com/PinkGoosik/artifality/wiki/Lunar-Damage)
 * Curse of Sliding
 
 
