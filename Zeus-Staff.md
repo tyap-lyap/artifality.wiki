@@ -1,4 +1,3 @@
-## Zeus Staff
 Zeus Staff is an artifact with which can spawn a zombie with a 10% chance. When used in hand summons lightning at the point the player is looking at.
 
 ## Tiers
