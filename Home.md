@@ -1,11 +1,11 @@
-## Welcome to the artifality wiki!
+# Welcome to the artifality wiki!
 Here you can see the full list of artifality's features.
 
-# Items
+## Items
 
-# Blocks
+## Blocks
 
-# Enchantments
+## Enchantments
 
 
 
