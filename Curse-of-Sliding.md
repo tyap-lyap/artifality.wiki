@@ -1,0 +1,1 @@
+Curse of Sliding is a Curse Enchantment that makes you slide on all blocks like on ice. Can be found in the chests or obtained through a villager trade.
