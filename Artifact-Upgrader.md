@@ -2,7 +2,7 @@ Artifact Upgrader allows you to upgrade your artifacts.
 
 ## Usage
 
-Place upgrader as a block and then right-click with 3 Incremental Blocks(for 2 tier) or with 1 Nether Star(for 3 tier) and then right-click with an artifact that could be upgraded.
+Place upgrader as a block and then right-click with 3 [Incremental Blocks](https://github.com/PinkGoosik/artifality/wiki/Crystal-Blocks)(for 2 tier) or with 1 Nether Star(for 3 tier) and then right-click with an artifact that could be upgraded.
 
 ## Recipe
 
