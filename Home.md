@@ -19,7 +19,4 @@ Welcome to the Artifality Wiki! Here you can see the full list of Artifality's f
 ## Enchantments
 
 * [Lunar Damage](https://github.com/PinkGoosik/artifality/wiki/Lunar-Damage)
-* Curse of Sliding
-
-
-
+* [Curse of Sliding](https://github.com/PinkGoosik/artifality/wiki/Curse-of-Sliding)
