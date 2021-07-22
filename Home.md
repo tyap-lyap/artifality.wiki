@@ -11,7 +11,7 @@ Welcome to the Artifality Wiki! Here you can see the full list of Artifality's f
 
 ## Blocks
 * [Artifact Upgrader](https://github.com/PinkGoosik/artifality/wiki/Artifact-Upgrader)
-* Crystal Clusters
+* [Crystal Clusters](https://github.com/PinkGoosik/artifality/wiki/Crystal-Clusters)
 * Crystal Blocks
 * Crystal Lens
 
