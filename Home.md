@@ -2,7 +2,7 @@
 Welcome to the Artifality Wiki! Here you can see the full list of Artifality's features.
 
 ## Items
-* Crystal Shards
+* [Crystal Shards](https://github.com/PinkGoosik/artifality/wiki/Crystal-Shards)
 * [Ukulele](https://github.com/PinkGoosik/artifality/wiki/Ukulele)
 * [Zeus Staff](https://github.com/PinkGoosik/artifality/wiki/Zeus-Staff)
 * [Invisibility Cape](https://github.com/PinkGoosik/artifality/wiki/Invisibility-Cape)
