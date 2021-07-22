@@ -3,7 +3,7 @@ Welcome to the Artifality Wiki! Here you can see the full list of Artifality's f
 
 ## Items
 * [Ukulele](https://github.com/PinkGoosik/artifality/wiki/Ukulele)
-* Zeus Staff
+* [Zeus Staff](https://github.com/PinkGoosik/artifality/wiki/Zeus-Staff)
 * Invisibility Cape
 * Forest Staff
 * Balloon
