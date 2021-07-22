@@ -3,4 +3,4 @@ Balloon is an artifact that you can craft or find in vanilla structures' chests(
 ## Recipe
 
 ## Overview
-<img alt="Icon" src="https://i.imgur.com/AqclzwT.png" width="128">
+<img alt="Icon" src="https://i.imgur.com/74ZhF8Y.png" width="128">
