@@ -1,11 +1,23 @@
-# Welcome to the artifality wiki!
-Here you can see the full list of artifality's features.
+# Artifality Wiki
+Welcome to the Artifality Wiki! Here you can see the full list of Artifality's features.
 
 ## Items
+* [Ukulele](https://github.com/PinkGoosik/artifality/wiki/Ukulele)
+* Zeus Staff
+* Invisibility Cape
+* Forest Staff
+* Balloon
+* Lunar Knowledge Book
 
 ## Blocks
+* Crystal Clusters
+* Crystal Blocks
+* Crystal Lens
 
 ## Enchantments
+
+* Lunar Damage
+* Curse of Sliding
 
 
 
