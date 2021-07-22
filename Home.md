@@ -6,7 +6,7 @@ Welcome to the Artifality Wiki! Here you can see the full list of Artifality's f
 * [Zeus Staff](https://github.com/PinkGoosik/artifality/wiki/Zeus-Staff)
 * [Invisibility Cape](https://github.com/PinkGoosik/artifality/wiki/Invisibility-Cape)
 * [Forest Staff](https://github.com/PinkGoosik/artifality/wiki/Forest-Staff)
-* Balloon
+* [Balloon](https://github.com/PinkGoosik/artifality/wiki/Balloon)
 * Lunar Knowledge Book
 
 ## Blocks
