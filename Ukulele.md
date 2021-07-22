@@ -6,5 +6,5 @@ Ukulele is an artifact that you can find in vanilla structures' chests(except vi
 2. 2 effect level, 20 seconds cooldown
 3. 3 effect level, 20 seconds cooldown
 
-## Texture
+## Overview
 <img alt="Icon" src="https://i.imgur.com/FZHBxE5.png" width="128">
