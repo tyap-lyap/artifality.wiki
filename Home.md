@@ -1,5 +1,5 @@
 # Artifality Wiki
-Welcome to the Artifality Wiki! Here you can see the full list of Artifality's features.
+Welcome to the Artifality Wiki! Here you can see the full list of Artifality Mod features.
 
 ## Items
 * [Crystal Shards](https://github.com/PinkGoosik/artifality/wiki/Crystal-Shards)
