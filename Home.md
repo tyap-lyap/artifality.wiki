@@ -10,6 +10,7 @@ Welcome to the Artifality Wiki! Here you can see the full list of Artifality's f
 * [Lunar Knowledge Book](https://github.com/PinkGoosik/artifality/wiki/Lunar-Knowledge-Book)
 
 ## Blocks
+* Artifact Upgrader
 * Crystal Clusters
 * Crystal Blocks
 * Crystal Lens
