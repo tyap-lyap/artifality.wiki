@@ -7,7 +7,7 @@ Welcome to the Artifality Wiki! Here you can see the full list of Artifality's f
 * [Invisibility Cape](https://github.com/PinkGoosik/artifality/wiki/Invisibility-Cape)
 * [Forest Staff](https://github.com/PinkGoosik/artifality/wiki/Forest-Staff)
 * [Balloon](https://github.com/PinkGoosik/artifality/wiki/Balloon)
-* Lunar Knowledge Book
+* [Lunar Knowledge Book](https://github.com/PinkGoosik/artifality/wiki/Lunar-Knowledge-Book)
 
 ## Blocks
 * Crystal Clusters
