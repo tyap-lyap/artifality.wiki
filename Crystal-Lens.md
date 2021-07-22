@@ -6,6 +6,9 @@ Crystal Lens is a block that makes things when placed on top of a Beacon Block.
 * Lunar Crystal Lens, gives a glowing effect to players in a radius of the Beacon.
 
 ## Recipes
+<img alt="Icon" src="https://i.imgur.com/cdn6MtL.png" width="256">
+<img alt="Icon" src="https://i.imgur.com/sEQMfUU.png" width="256">
+<img alt="Icon" src="https://i.imgur.com/6w10pf4.png" width="256">
 
 ## Overview
 ### Incremental Lens
